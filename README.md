@@ -1,14 +1,14 @@
 <div align="center">
 
 # Hi, I'm Omar Tamer 👋
-### Cloud & DevOps Engineer · Cairo, Egypt 🇪🇬
+### DevOps Engineer · Cairo, Egypt 🇪🇬
 
-DevOps Engineer with 1 year of hands-on experience in containerized deployments, CI/CD automation, Docker, Kubernetes, and Nginx across cloud, hybrid, and on-premises environments.
+DevOps Engineer with 1 year of hands-on experience in containerized deployments, CI/CD automation, and Linux-based infrastructure across cloud and on-premises environments. Skilled in Docker, Kubernetes, and Nginx, with a focus on deployment reliability and reducing operational complexity through practical automation.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--tamer03-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omar-tamer03)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--tamer03-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-tamer03/)
 [![Email](https://img.shields.io/badge/Email-omartamerdev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omartamerdev@gmail.com)
 [![Blog](https://img.shields.io/badge/Blog-omar--blogs-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://omar-blogs.hashnode.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://omartamerportfolio.lovable.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://omartamerportfolio.lovable.app/)
 
 </div>
 
@@ -16,11 +16,12 @@ DevOps Engineer with 1 year of hands-on experience in containerized deployments,
 
 ## About Me
 
--  DevOps Engineer at **Prime Academy**, running production infra for 8+ services
--  Deep hands-on experience with **Kubernetes, Docker Swarm, Terraform, and CI/CD**
--  Recently shipped a **production-grade AI healthcare platform on AWS EKS**
--  Cut CI compute usage ~89% and NAT data-transfer cost ~40% on that same platform
+-  DevOps Engineer at **Prime Academy**, running production infrastructure for 8 services
+-  Hands-on with **Docker Swarm, Kubernetes, Terraform, and CI/CD**
+-  Built a **production-grade AI healthcare platform on AWS EKS** (graduation project)
+-  Cut CI compute usage ~89% and NAT data-transfer cost ~40% on that platform
 -  BSc Computer Science, Egyptian E-Learning University (2022–2026)
+-  Currently completing the **Professional DevSecOps Engineer** program at NTI
 -  Writing about DevOps at **[omar-blogs.hashnode.dev](https://omar-blogs.hashnode.dev/)**
 
 <br/>
@@ -41,51 +42,51 @@ DevOps Engineer with 1 year of hands-on experience in containerized deployments,
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F5A800?style=for-the-badge&logo=grafana&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 <br/>
 
-## Experience
+##  Experience
 
-<table>
-<tr>
-<td width="180"><b>Jun 2026 – Present</b></td>
-<td>
+### DevOps Engineer · Prime Academy
+*Jun 2026 – Present · Remote*
 
-**DevOps Engineer · Prime Academy** *(Freelance, Remote)*
-Migrated 8 production services to a new server in ~15 minutes using declarative Docker Swarm configuration, cutting manual deployment steps and environment drift. Containerized all 8 services on non-root Alpine images with 3-replica rolling updates, shrinking image size by ~55% via optimized multi-stage builds. Built multi-environment GitHub Actions CI/CD pipelines for Beta and Production with service-level change detection, dynamic build matrices, BuildKit caching, SHA-tagged image publishing, and environment-specific Docker Swarm deployments over SSH. Hardened production by moving secrets to Docker secrets, enforcing non-root execution, and restricting hidden-file access through Nginx. Configured Nginx for SPA fallback, static asset caching, SSE streaming, Cloudflare R2 proxying, and maintenance mode. Centralized container log access with Dozzle behind Basic Auth and set up per-service log rotation.
+- Migrated 8 production services to a new server in ~15 minutes using declarative Docker Swarm configuration, cutting manual deployment steps and environment drift.
+- Containerized all 8 services on non-root Alpine images with 3-replica rolling updates, shrinking image size by ~55% via multi-stage builds.
+- Built multi-environment GitHub Actions CI/CD pipelines (Beta/Production) with service-level change detection, dynamic build matrices, BuildKit caching, SHA-tagged images, and Docker Swarm deployments over SSH.
+- Hardened production by moving secrets to Docker secrets, enforcing non-root containers, and restricting hidden-file access through Nginx.
+- Configured Nginx as a reverse proxy for SPA fallback, static asset caching, SSE streaming, Cloudflare R2 proxying, and maintenance mode.
+- Centralized container logs with Dozzle behind Basic Auth and set up per-service log rotation.
 
-</td>
-</tr>
-<tr>
-<td><b>Oct 2025 – Jan 2026</b></td>
-<td>
+### DevOps Engineer · EDP 50Hetz
+*Oct 2025 – Jan 2026 · Remote*
 
-**DevOps Engineer · EDP 50Hetz** *(Freelance, Remote)*
-Built a Python data-collection pipeline running in on-prem Kubernetes
-Pods, securing metric retrieval to NetApp storage via an Nginx reverse
-proxy. Engineered service-to-service communication across container
-networking and on-prem cluster management.
+- Built a Python data-collection pipeline running in on-prem Kubernetes Pods, securing metric retrieval to NetApp storage via an Nginx reverse proxy.
+- Engineered service-to-service communication across container networking and on-prem cluster management.
 
-</td>
-</tr>
-<tr>
-<td><b>Aug 2025 – Oct 2025</b></td>
-<td>
+### DevOps Engineer · Freelance
+*Aug 2025 – Oct 2025 · Remote*
 
-**DevOps Engineer** *(Freelance, Remote)*
-Implemented containerized architecture with Docker + Dokploy, isolating
-Frontend, Backend, Nginx, and Database into separate services. Chose
-Dokploy over Kubernetes for a small-scale workload to cut operational
-overhead, and set up webhook-triggered deployments plus GitHub Actions
-CI/CD with integration testing before production releases.
+- Implemented a containerized architecture with Docker and Dokploy, isolating Frontend, Backend, Nginx, and Database into separate services.
+- Chose Dokploy over Kubernetes for a small-scale workload to cut operational overhead, with webhook-triggered deployments and GitHub Actions CI/CD including integration testing before production releases.
 
-</td>
-</tr>
-</table>
+<br/>
+
+##  Education
+
+| | |
+|---|---|
+| **Egyptian E-Learning University** · BSc Computer Science | 2022 – 2026 |
+| **National Telecommunication Institute (NTI)** · Professional DevSecOps Engineer (Digital Egypt Youth – HireReady), a 294-hour program covering Linux, Bash, Python, Git, Docker, Kubernetes, AWS, OpenStack, Terraform, and Ansible | Oct 2026 – Jan 2027 |
 
 <br/>
 
@@ -103,11 +104,17 @@ CI/CD with integration testing before production releases.
 
 ##  Certifications
 
--  Google Associate Cloud Engineer *(Feb 2026)*
--  AWS Solutions Architect – Associate *(Sep 2025)*
+-  [Google Associate Cloud Engineer](https://www.credly.com/badges/c2391562-0946-4838-a078-a4779b9ae929/public_url) *(Feb 2026)* 🔗
+-  [AWS Solutions Architect – Associate](https://www.credly.com/badges/3ba2a77f-8892-4c80-9b3e-e43d3667c312/public_url) *(Sep 2025)* 🔗
 -  Microsoft Security Fundamentals *(Sep 2025)*
--  Microsoft Azure Fundamentals *(Jun 2025)*
--  AWS Certified Cloud Practitioner *(Mar 2024)*
+-  [Microsoft Azure Fundamentals](https://www.credly.com/badges/d4d4bd6c-bcc4-486f-8242-f9364d8d8414/public_url) *(Jun 2025)* 🔗
+-  [AWS Certified Cloud Practitioner](https://www.credly.com/badges/dc61ec71-6597-45c0-bd8d-c58d8a5c4627/public_url) *(Mar 2024)* 🔗
+
+<br/>
+
+##  Languages
+
+**Arabic** (Native) · **English** (Intermediate)
 
 <br/>
 
